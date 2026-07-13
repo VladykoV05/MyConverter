@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="12dp"
+    android:background="@color/background_gray"
+    android:layout_marginBottom="4dp">
+
+    <TextView
+        android:id="@+id/currencyText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        tools:text="USD" />
+
+    <TextView
+        android:id="@+id/buyRate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/rate_buy"
+        android:textSize="14sp"
+        android:layout_marginEnd="16dp" />
+
+    <TextView
+        android:id="@+id/sellRate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/rate_sell"
+        android:textSize="14sp" />
+
+</LinearLayout>

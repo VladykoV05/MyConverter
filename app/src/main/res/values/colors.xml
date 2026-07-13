@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primary_green">#4CAF50</color>
+    <color name="primary_green_light">#81C784</color>
+    <color name="background_gray">#F5F5F5</color>
+    <color name="status_blue_bg">#E3F2FD</color>
+    <color name="status_blue_text">#1976D2</color>
+    <color name="text_secondary">#666666</color>
+    <color name="text_hint">#999999</color>
+    <color name="divider">#E0E0E0</color>
+    <color name="rate_buy">#4CAF50</color>
+    <color name="rate_sell">#F44336</color>
+    <color name="result_blue">#2196F3</color>
+</resources>

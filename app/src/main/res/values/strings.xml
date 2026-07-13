@@ -1,0 +1,51 @@
+<resources>
+    <string name="app_name">MyConverter</string>
+
+    <string name="main_title">Отделения банка</string>
+    <string name="search_hint">Поиск по городу, улице или названию</string>
+    <string name="find_best_rates_title">Найти самые выгодные курсы</string>
+    <string name="currency_label">Валюта:</string>
+    <string name="operation_label">Операция:</string>
+    <string name="radio_buy">Хочу купить</string>
+    <string name="radio_sell">Хочу продать</string>
+    <string name="find_best_rates">Найти лучшие курсы</string>
+    <string name="reset_filters">Сбросить все фильтры</string>
+    <string name="status_loading">Загрузка данных…</string>
+    <string name="status_fetching">Получение отделений…</string>
+    <string name="filter_type_label">Тип населённого пункта</string>
+    <string name="filter_city_label">Город/посёлок</string>
+    <string name="all_types">Все типы</string>
+    <string name="all_cities">Все города</string>
+    <string name="favorites_only">Только избранные</string>
+    <string name="empty_state">Нет отделений для отображения</string>
+    <string name="retry">Повторить</string>
+
+    <string name="status_loaded">Загружено %d отделений</string>
+    <string name="status_shown">Показано %d отделений</string>
+    <string name="status_offline">Оффлайн режим: %d отделений</string>
+    <string name="status_empty_api">API вернуло пустой список</string>
+    <string name="status_best_rates">Топ-%1$d отделений с лучшими курсами для %2$s %3$s</string>
+    <string name="status_best_rates_found">Найдены лучшие курсы для %1$s %2$s</string>
+    <string name="operation_buying">покупки</string>
+    <string name="operation_selling">продажи</string>
+    <string name="error_no_internet">Нет интернета. Проверьте соединение.</string>
+    <string name="error_timeout">Таймаут соединения с сервером</string>
+    <string name="error_server">Ошибка сервера: %d</string>
+    <string name="error_generic">Ошибка: %s</string>
+
+    <string name="dialog_select_settlement_type">Выберите тип населённого пункта</string>
+    <string name="dialog_select_city">Выберите населённый пункт</string>
+
+    <string name="back">Назад</string>
+    <string name="branch_default_title">Отделение</string>
+    <string name="address_label">Адрес</string>
+    <string name="rates_title">Курсы валют</string>
+    <string name="calculator_title">Калькулятор</string>
+    <string name="amount_hint">Сумма</string>
+    <string name="sell_currency">Продать валюту</string>
+    <string name="buy_currency">Купить валюту</string>
+    <string name="result_label">Результат:</string>
+    <string name="no_currencies">Нет доступных валют</string>
+    <string name="rate_dash">-</string>
+    <string name="rate_info_format">%1$s: %2$.4f</string>
+</resources>
